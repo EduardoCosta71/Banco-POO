@@ -54,7 +54,7 @@ class ContaEspecial(ContaBancaria):
         
         
 c1 = ContaBancaria ("Eduardo", 1, 100)
-c2 = ContaBancaria ("Giovanna", 2, 300, 200)
+c2 = ContaBancaria ("TutiFruti", 2, 300, 200)
 
 c1.sacar(50)
 c2.sacar(150)
